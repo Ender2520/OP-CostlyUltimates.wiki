@@ -2,7 +2,7 @@
 * Nano-Boost, but the boosted player is invincible.
 
 ## Custom Changes
-* Mega Boost also affects some of the custom ultimate.
+* Mega Boost also affects some of the custom ultimates.
 
 > ### Baptiste
 > Amplification Matrix range 20 >>> 30
