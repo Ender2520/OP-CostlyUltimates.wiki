@@ -30,7 +30,7 @@
 
 > ### Sigma
 > Gravitic Flux pull magnitude 15.0 >>> 22.5
-> Gravitic Flux extra pull range 12.0 >>> 18.0
+Gravitic Flux extra pull range 12.0 >>> 18.0
 
 > ### Soldier
 > Helix Pack rocket damage 120 >>> 180
