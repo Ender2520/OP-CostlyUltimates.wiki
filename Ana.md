@@ -7,9 +7,6 @@
 > ### Baptiste
 > Amplification Matrix range 20 >>> 30
 
-> ### Bastion
-> Heat-Seeking Missile damage 400-400 >>> 600-600
-
 > ### Brigitte
 > Rally cooldown buff 35% >>> 50%
 
