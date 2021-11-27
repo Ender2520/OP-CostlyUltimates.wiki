@@ -22,14 +22,5 @@
 > ### Roadhog
 > Whole Hog pull magnitude 5.0 >>> 7.5
 
-> ### Soldier
-> Helix Pack rocket damage 120 >>> 180
-
-> ### Symmetra
-> Super Turret damage per second 120 >>> 180
-
-> ### Widowmaker
-> Chamber damage 300 >>> 450
-
-> ### Wrecking Ball
-> Trap Transfer explosion damage 400 >>> 600
+> ### ALL DAMAGING ULTIMATES
+> Increased Damage by 50%
